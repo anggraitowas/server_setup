@@ -9,7 +9,6 @@ sudo apt update -y && sudo apt upgrade -y
 echo "Installing GIT, Curl, ZIP, Python3, and Python3-pip"
 sudo apt install -y git curl zip python3 python3-pip
 
-# Installing Docker
 echo "Installing Docker"
 # Install dependencies
 sudo apt install -y apt-transport-https ca-certificates curl software-properties-common
@@ -22,12 +21,11 @@ sudo apt update -y
 # Install Docker Engine
 sudo apt install -y docker-ce docker-ce-cli containerd.io
 
-# Verify Docker Installation
 echo "Verifying Docker Installation"
 sudo systemctl start docker
 sudo systemctl enable docker
 sudo docker --version
 
-# Check Docker Status
+echo "Check Docker Status"
 sudo systemctl status docker
 echo "Setup completed"
